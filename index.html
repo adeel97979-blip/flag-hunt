@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flag Hunt: a beginner CTF you play in the browser</title>
+  <meta name="description" content="Sixteen beginner capture-the-flag challenges in encoding, Linux, forensics, cryptography, web and AI security. Runs entirely in your browser.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the challenge</a>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">
+        <h1>Flag Hunt</h1>
+        <p>Sixteen beginner CTF challenges. Nothing to install.</p>
+      </div>
+      <div class="meter" aria-live="polite">
+        <div class="meter-nums"><strong id="score">0</strong> <span>of <span id="score-max">0</span> points</span></div>
+        <div class="meter-bar" role="progressbar" aria-label="Flags captured" aria-valuemin="0" aria-valuemax="16" aria-valuenow="0" id="bar"><span id="bar-fill"></span></div>
+        <div class="meter-sub"><span id="solved-count">0</span> of <span id="total-count">0</span> flags captured</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="rail" aria-label="Challenges" id="rail"></nav>
+    <main id="main" tabindex="-1"></main>
+  </div>
+
+  <footer class="foot">
+    <p>Flags look like <code>CTFQ{...}</code>. Everything is simulated: no real system is touched. Only practise hacking on systems you own or have permission to test.</p>
+    <button type="button" class="link" id="reset">Reset my progress</button>
+  </footer>
+
+  <script src="js/sha256.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

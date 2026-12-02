@@ -1,0 +1,8 @@
+{
+  "name": "flag-hunt",
+  "version": "1.0.0",
+  "description": "A beginner capture-the-flag game that runs entirely in the browser.",
+  "scripts": { "test": "node tests/check.js", "start": "python3 -m http.server 8000" },
+  "license": "MIT",
+  "private": true
+}
