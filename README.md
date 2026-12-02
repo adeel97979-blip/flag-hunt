@@ -2,7 +2,7 @@
 
 A beginner capture-the-flag (CTF) game that runs entirely in your browser. Sixteen challenges teach the same skills as a real CTF workshop: decoding, the Linux command line, digital forensics, cryptography, web weaknesses and AI security. Nothing to install, no server, no real system is ever touched.
 
-**Play it:** `https://<your-username>.github.io/flag-hunt/` (see [Publishing](#publishing-on-github-pages))
+**Play it: https://adeel97979-blip.github.io/flag-hunt/` (see [Publishing](#publishing-on-github-pages))
 
 ## What you can do in the game
 
